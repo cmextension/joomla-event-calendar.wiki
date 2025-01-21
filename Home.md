@@ -1,1 +1,1 @@
-Event Calendar is a Joomla! component that helps you integrate the JavaScript event calendar [https://github.com/vkurko/calendar/](https://github.com/vkurko/calendar/) to your Joomla! website.
+//
