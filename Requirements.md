@@ -1,1 +1,0 @@
-* Joomla! 5.x. See technical requirements for Joomla! 5.x [here](https://manual.joomla.org/docs/next/get-started/technical-requirements/#requirements-for-joomla-5x).
